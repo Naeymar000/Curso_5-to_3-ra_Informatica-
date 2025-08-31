@@ -1,0 +1,10 @@
+- [x] Add media queries for tablets (1024px) in css/index.css
+- [x] Add media queries for large mobiles (600px) in css/index.css
+- [x] Add media queries for small mobiles (360px) in css/index.css
+- [x] Adjust title font-size to be more fluid in css/index.css
+- [x] Ensure button min-height for touch in css/index.css
+- [x] Add media queries for tablets (1024px) in css/style.css
+- [x] Add media queries for large mobiles (600px) in css/style.css
+- [x] Add media queries for small mobiles (360px) in css/style.css
+- [x] Adjust flower scales for better visibility on small screens in css/style.css
+- [ ] Test responsiveness using browser dev tools
